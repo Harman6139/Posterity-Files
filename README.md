@@ -20,6 +20,9 @@ Future agents should read the relevant modules **before** configuring access, la
 4. [`modules/PRO_MATH_RESEARCH_PROMPTING.md`](modules/PRO_MATH_RESEARCH_PROMPTING.md)  
    CDC/Kerger-inspired playbook for assigning frontier mathematical research to a high-reasoning Pro model with minimal repository/context overhead, independent proof search, hostile audit, and repair/closure discipline.
 
+5. [`modules/WHACK_A_MOLE_RESOLUTION.md`](modules/WHACK_A_MOLE_RESOLUTION.md)  
+   Reusable research workflow for recurring obstructions. Includes the residual record, strict progress checks, independent stopping rules and copyable prompts for discovery, proof and strategy.
+
 ## Canonical Pro math prompts
 
 Use these as the default three-session workflow for important theorem work:
